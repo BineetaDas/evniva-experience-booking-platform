@@ -1,4 +1,4 @@
-import type { ExperienceGallery } from "../../types/interfaces/experienceGallery.interface";
+import type { ExperienceGallery } from "../../types/interfaces/user/experienceGallery.interface";
 
 export const experienceGallery: ExperienceGallery[] = [
   {

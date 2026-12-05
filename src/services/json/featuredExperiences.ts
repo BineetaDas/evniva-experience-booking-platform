@@ -1,65 +1,63 @@
-import type { Experience } from "../../types/interfaces/experience.interface";
+//
+import type { Experience } from "../../types/interfaces/user/experience.interface";
 
 import activitiesImage from "../../assets/images/mountain-adventure.jpg";
-import eventsImage from "../../assets/images/live-song.jpg";
-import playsImage from "../../assets/images/theatre.jpg";
-import artSoul from "../../assets/images/art-workshop.jpg";
 
 export const featuredExperiences: Experience[] = [
   {
     id: 1,
-    title: "Live Music Festival",
+    title: "Kolkata Music Carnival 2026",
     description:
-      "Feel the rhythm, live the moment. An unforgettable night of music, food and good vibes.",
-    image: eventsImage,
-    location: "Kolkata",
+      "Experience an unforgettable evening of live music, amazing artists and energetic crowds.",
+    image: "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=800",
+    location: "Eco Park, Kolkata",
     category: "Events",
-    date: "12 Oct 2026",
-    time: "07:00 PM",
+    date: "22 Nov 2026",
+    time: "6:00 PM",
     rating: 4.8,
     reviews: 2409,
     price: 999,
   },
   {
     id: 2,
-    title: "The Last Act",
+    title: "The Mousetrap",
     description:
-      "Experience a captivating theatre performance filled with powerful storytelling and memorable moments.",
-    image: playsImage,
+      "A thrilling murder mystery where every guest has a secret and nobody is above suspicion.",
+    image:
+      "https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=900&q=85",
     location: "Kolkata",
     category: "Plays",
-    date: "15 Oct 2026",
+    date: "22 Nov 2026",
     time: "07:30 PM",
-    rating: 4.9,
+    rating: 4.8,
     reviews: 856,
-    price: 799,
+    price: 599,
   },
   {
     id: 3,
-    title: "Adventure Day",
-    description:
-      "Step into nature and enjoy an exciting outdoor adventure surrounded by breathtaking mountain views.",
+    title: "Mountain Trekking Adventure",
+    description: "Discover scenic mountain trails and beautiful landscapes.",
     image: activitiesImage,
     location: "Darjeeling",
     category: "Activities",
     date: "20 Oct 2026",
     time: "06:00 AM",
-    rating: 4.7,
+    rating: 4.9,
     reviews: 342,
     price: 1499,
   },
   {
     id: 4,
-    title: "Art & Soul",
+    title: "Contemporary Art Exhibition",
     description:
-      "Explore creativity, culture and live artistic performances in a vibrant and inspiring atmosphere.",
-    image: artSoul,
-    location: "Kolkata",
+      "Discover contemporary artworks, creative installations and inspiring artistic expressions.",
+    image: "https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=800",
+    location: "Government Museum, Chennai",
     category: "Events",
-    date: "25 Oct 2026",
-    time: "06:30 PM",
-    rating: 4.8,
+    date: "30 Nov 2026",
+    time: "12:00 PM",
+    rating: 4.6,
     reviews: 621,
-    price: 999,
+    price: 199,
   },
 ];

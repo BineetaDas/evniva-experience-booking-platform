@@ -3,7 +3,7 @@ import eventsImage from "../../assets/images/events.jpg";
 import playsImage from "../../assets/images/plays.jpg";
 import activitiesImage from "../../assets/images/activities.jpg";
 
-import type { Category } from "../../types/interfaces/category.interface";
+import type { Category } from "../../types/interfaces/user/category.interface";
 
 export const categories: Category[] = [
   {
